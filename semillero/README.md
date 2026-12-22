@@ -25,9 +25,8 @@ llamar `Main` a la clase.
 
 ## Incompletos
 
-La carpeta `incompletos/` guarda dos intentos que no terminan (ciclos infinitos) y
-que no se compilan: `E.java`, sin resolver, y `JavaApplication16.java`, una primera
-versión de `MultiploDeOnce`.
+La carpeta `incompletos/` guarda `JavaApplication16.java`, una primera versión de
+`MultiploDeOnce` que no termina (ciclo infinito) y que no se compila.
 
 ## Contexto
 
