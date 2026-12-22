@@ -1,9 +1,13 @@
-# pruebasDeAlgotrimos
+# Pruebas de algoritmos
 
-Un único archivo de prueba de algoritmos (`prueba.java`). Ejercicio menor sin mayor contexto.
+`SubindicesFormula` extrae los subíndices de una fórmula química: con `C6H12O6`
+muestra 6, 12 y 6.
 
-## Tecnologías
-- Java
+## Uso
 
-## Estado
-Muy pequeño para ser un repo propio — mejor fusionarlo en un repo tipo "ejercicios-varios" junto con `Ejercicios`, `guias`, `aplicationdmrd` y `semillero`.
+Requiere Maven y un JDK 8 o superior.
+
+```
+mvn test
+java -cp target/classes algoritmos.SubindicesFormula
+```

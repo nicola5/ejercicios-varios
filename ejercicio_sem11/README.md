@@ -1,14 +1,26 @@
-# Ejercicio (Semestre 11)
+# Ejercicio (semestre 11)
 
-Mini-proyecto Java con **Java MVC (JSR 371)** y CDI: un sistema simple de comentarios.
+`comentarios-mvc/` es una aplicación web que recibe y lista comentarios, hecha con
+**Java MVC 1.0 (JSR 371)**, CDI y Bean Validation. Parte de la plantilla
+[mvc-1.0-blank](https://github.com/making/mvc-1.0-blank).
 
-## Contenido
-- `1/src/main/java/1/CommentController.java` — controlador (`@Controller`, `@Path("comments")`)
-- `1/src/main/java/1/Comments.java`, `CommentForm.java`, `App.java`
-- `Main.java`, `Mensaje.java` — ejercicio suelto adicional
+- `CommentController`: muestra y recibe el formulario, con protección CSRF
+- `CommentForm`: valida el comentario (de 1 a 10 letras o números)
+- `Comments`: guarda los comentarios en memoria
 
-## Tecnologías
-- Java, javax.mvc (JSR 371), CDI, Bean Validation
+`Main.java` y `Mensaje.java` son archivos sueltos de práctica.
+
+## Uso
+
+Requiere Maven y un JDK 8 o superior.
+
+```
+cd comentarios-mvc
+mvn package
+```
+
+El archivo `target/comentarios-mvc-1.0.war` se despliega en un servidor Java EE 7.
 
 ## Contexto
-Curso CSI, Semestre 11, Ingeniería de Sistemas. Buen ejemplo de un framework MVC "puro Java" poco común de ver.
+
+Curso CSI, semestre 11, Ingeniería de Sistemas.

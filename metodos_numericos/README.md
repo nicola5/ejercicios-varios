@@ -1,9 +1,28 @@
-# Métodos Numéricos
+# Métodos numéricos
 
-Un único archivo: `gauss.cpp`, implementación del método de **eliminación de Gauss** para resolver sistemas de ecuaciones.
+`EliminacionGauss` resuelve sistemas de ecuaciones lineales por **eliminación de
+Gauss** con pivoteo parcial. El ejercicio original estaba en C++.
 
-## Tecnologías
-- C++ — tu único ejercicio en C/C++ rescatado.
+## Uso
+
+Requiere Maven y un JDK 8 o superior.
+
+```
+mvn test
+java -cp target/classes metodos.EliminacionGauss
+```
+
+El programa pide la cantidad de ecuaciones y la matriz aumentada. Por ejemplo, para
+`2x + y = 5` y `x - y = 1`:
+
+```
+2
+2 1 5
+1 -1 1
+```
+
+Resultado: `x1 = 2.000000`, `x2 = 1.000000`.
 
 ## Contexto
-Curso de Métodos Numéricos, Semestre 5, Ingeniería de Sistemas. Muy pequeño para un repo propio — considera fusionarlo con otros ejercicios sueltos.
+
+Curso de Métodos Numéricos, semestre 5, Ingeniería de Sistemas.

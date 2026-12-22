@@ -1,0 +1,18 @@
+# Salidas de compilación
+build/
+dist/
+target/
+bin/
+obj/
+*.class
+nbproject/private/
+.vs/
+
+# Material de terceros con derechos de autor: no publicar
+*.pdf
+
+# Respaldos del editor
+*~
+
+# Configuración local de Claude Code
+.claude/
